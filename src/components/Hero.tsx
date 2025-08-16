@@ -30,7 +30,7 @@ export const Hero = () => {
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             Hi, I'm{" "}
             <span className="text-gradient">
-              Alex Thompson
+              Akshit Choudhary
             </span>
           </h1>
           

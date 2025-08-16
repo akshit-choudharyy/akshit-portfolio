@@ -2,18 +2,18 @@ import { Badge } from "@/components/ui/badge";
 
 export const Skills = () => {
   const frontendSkills = [
-    "React", "TypeScript", "JavaScript", "HTML5", "CSS3", 
-    "Tailwind CSS", "Next.js", "Vue.js", "Responsive Design"
+    "React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", 
+    "Tailwind CSS", "Shadcn", "Material UI", "DaisyUI", "MagicUI"
   ];
   
   const backendSkills = [
-    "Node.js", "Express", "MongoDB", "PostgreSQL", "MySQL", 
-    "REST APIs", "GraphQL", "Python", "Django"
+    "Node.js", "Express.js", "MongoDB", "PostgreSQL", "MySQL", 
+    "REST APIs", "WebSocket", "JWT", "bcrypt"
   ];
   
   const tools = [
-    "Git", "GitHub", "VS Code", "Docker", "AWS", 
-    "Vercel", "Netlify", "Figma", "Postman"
+    "Git", "GitHub", "VS Code", "Docker", "Jenkins", 
+    "Vercel", "Netlify", "Cloudinary", "Razorpay", "Stripe"
   ];
 
   const SkillCategory = ({ title, skills, gradient }: { 
