@@ -1,4 +1,5 @@
 import { Code, Coffee, Lightbulb } from "lucide-react";
+import techBg from "@/assets/tech-bg.jpg";
 
 export const About = () => {
   return (
@@ -46,8 +47,16 @@ export const About = () => {
           
           <div className="relative">
             <div className="aspect-square rounded-2xl gradient-secondary p-8 shadow-card">
-              <div className="w-full h-full rounded-xl bg-accent/20 flex items-center justify-center">
-                <div className="text-center">
+              <div 
+                className="w-full h-full rounded-xl bg-accent/20 flex items-center justify-center relative overflow-hidden"
+                style={{
+                  backgroundImage: `url(${techBg})`,
+                  backgroundSize: 'cover',
+                  backgroundPosition: 'center',
+                }}
+              >
+                <div className="absolute inset-0 bg-background/80 backdrop-blur-sm"></div>
+                <div className="text-center relative z-10">
                   <div className="text-6xl font-bold text-gradient mb-4">1+</div>
                   <div className="text-xl font-semibold mb-2">Years Experience</div>
                   <div className="text-muted-foreground">Building Amazing Things</div>

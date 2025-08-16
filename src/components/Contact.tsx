@@ -35,19 +35,19 @@ export const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "alex@example.com",
-      href: "mailto:alex@example.com"
+      value: "akshit8859@gmail.com",
+      href: "mailto:akshit8859@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567"
+      value: "+91 8859482308",
+      href: "tel:+918859482308"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Noida, India",
       href: "#"
     }
   ];

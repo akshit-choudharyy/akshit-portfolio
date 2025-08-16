@@ -34,7 +34,7 @@ export const Skills = () => {
             <Badge 
               key={skill} 
               variant="secondary" 
-              className="bg-accent/50 hover:bg-primary/20 border border-primary/20 transition-colors duration-200"
+              className="bg-accent/50 hover:bg-primary/20 border border-primary/20 transition-colors duration-200 text-foreground"
             >
               {skill}
             </Badge>

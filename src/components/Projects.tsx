@@ -11,6 +11,13 @@ export const Projects = () => {
       githubLink: "#"
     },
     {
+      title: "LetUsNudge - Productivity Platform",
+      description: "A productivity and task management platform designed to help users stay focused and achieve their goals with smart nudges and reminders.",
+      technologies: ["React.js", "TypeScript", "Node.js", "PostgreSQL", "Express.js", "JWT"],
+      liveLink: "https://letusnudge.com/",
+      githubLink: "#"
+    },
+    {
       title: "QuickChat - Realtime Chat App",
       description: "Fully-featured chat application using the MERN stack with hybrid CSS and Tailwind CSS for sleek responsive UI design. Implemented real-time messaging via Socket.IO, secure authentication using JWT and bcrypt hashing.",
       technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Socket.IO", "JWT", "WebRTC"],
